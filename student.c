@@ -44,7 +44,6 @@ int main() {
 
     return 0;
 }
-
 // Function definition
 void triangle(int a, int *p, float *ar) {
     *p = 3 * a;                   // perimeter ke address par value store ki
