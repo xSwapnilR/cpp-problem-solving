@@ -39,6 +39,7 @@ int main() {
     // Sirf 1 baar info store ki
     struct Student s1 = {"nikhil", 36, 90.0};
     struct Student s2 = {"kunal",45,100};
+    
 
     // Ab bas 's1' bhejo, baar-baar info nahi likhni padegi!
     displayResult(s1);

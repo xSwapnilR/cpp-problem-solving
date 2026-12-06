@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main() {
     int arr[50], n, num, index;
 
