@@ -4,13 +4,13 @@ int main() {
     int a = 10; 
     char st[50];
 
-    int  *b=&a;
+    int *b=&a;
     printf("The value of is %c");
     scanf("%s",&st);
     printf("The value of a is %d", a );
     
     printf("The address of a is %d", &a);
-    printf("The value of a is %d",b);
+    printf("The value of a is %d",*b);
     return 0 ; 
 }
 
